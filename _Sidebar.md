@@ -1,3 +1,3 @@
 **Contents**:
-* [[Documentation]]
-* [[Tutorial]]
+* [[Pathivar documentation]]
+* [[Pathivar tutorial]]
