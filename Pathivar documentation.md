@@ -1,4 +1,4 @@
 Pathivar documentation
 
 
-![aaaa](images/pathivar-legend.png)
+![Legend](images/pathivar-legend.png)
