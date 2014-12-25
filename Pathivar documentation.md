@@ -7,7 +7,8 @@ Pathivar documentation
 ## Selecting sample from a multi-sample VCF
 
 ## Inheritance pattern
-Recessive inheritance means both genes in a pair must be defective to display phenotype (typically disease). People with only one defective gene in the pair are considered carriers. Dominant inheritance means 
+Recessive inheritance means both genes in a pair must be defective to cause the phenotype (typically disease). People with only one defective gene in the pair are considered carriers. Dominant inheritance means that the phenotype arises only with one defective gene. 
+
 
 # Results
 
