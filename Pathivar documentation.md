@@ -26,7 +26,9 @@ Typically, stop loss, stop gain and splicing disrupting variants are considered 
 ooo Aqui scores-img.png
 
 ## Pathways
-The pathways over which the impact of the mutations found in the VCF uploaded that are deleterious according the thresholds defined above must be selected. Select all and deselect all buttons can help in multiple selections. At least one pathway must be selected.
+The pathways over which the impact of the mutations found in the VCF uploaded that are deleterious according the thresholds defined above must be selected here. **Select all** and **deselect all** buttons can help in multiple selections. At least one pathway must be selected.
+
+The definitions of signalling pathways used here are taken from [KEGG](http://www.genome.jp/kegg/pathway.html). 
 
 ooo Aqui pathways-img.png
 
@@ -35,6 +37,11 @@ Each mutation found in the uploaded VCF have a predicted effect depending on the
 
 ooo Aqui Consequence-imb.png
   
+## Tissue
+Finally, the pattern of gene expression must be taken from the tissue of interest. Deleterious mutations affecting genes non expressed in the tissue of interest are irrelevant for signalling in this tissue. Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively, and can be selected with the corresponding buttons.
+
+ooo Aqui Tissue-img.png
+
 # Results
 
 ![Legend](images/pathivar-legend.png)
