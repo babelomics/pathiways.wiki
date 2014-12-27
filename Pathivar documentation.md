@@ -8,7 +8,7 @@ Signalling pathways are taken from [KEGG](http://www.genome.jp/kegg/pathway.html
 
 ## Selecting sample from a multi-sample VCF
 When the VCF file uploaded contains more than one sample, the sample to be analysed can be selected using this option.
->>> SampleName-img.png aqui
+ooo SampleName-img.png aqui
 
 ## Inheritance pattern
 Recessive inheritance means both genes in a pair must be defective to cause the phenotype (typically disease). People with only one defective gene in the pair are considered carriers. Dominant inheritance means that the phenotype arises with only one defective gene. 
