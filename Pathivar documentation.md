@@ -12,13 +12,27 @@ When the VCF file uploaded contains more than one sample, the sample to be analy
 
 ooo SampleName-img.png aqui
 
+# Defining the analysis
 ## Inheritance pattern
 Recessive inheritance means both genes in a pair must be defective to cause the phenotype (typically disease). People with only one defective gene in the pair are considered carriers. Dominant inheritance means that the phenotype arises with only one defective gene. 
+
 When both alleles of a gene harbor mutations, but the mutations are different, these mutations are called compound heterozygous. PATHiVar allows considering this type of effect.
 
+ooo Aqui inheritance-img.png
+
 ## Prediction of the impact of mutations
-Typically, stop loss, stop gain and splicing disrupting variants are considered damaging mutations. The impact and damaging effect of non-synonymous variants on the functionality of the affected protein can be predicted by computing SIFT ([Kumar et al 2009](http://www.nature.com/nprot/journal/v4/n7/abs/nprot.2009.86.html)) and Polyphen ([Ramentsky et al., 2002](http://nar.oxfordjournals.org/content/30/17/3894.short)) damage scores. This prediction can be extended outside the coding regions using the phastCons ([Siepel et al., 2005](http://genome.cshlp.org/content/15/8/1034.short)) conservation score. By default, variants with a phastCons conservation score higher than 200, a SIFT score lower than 0.05 or a Polyphen score higher than 0.95 are considered as damaging. The threshold value can be changed by the user
- 
+Typically, stop loss, stop gain and splicing disrupting variants are considered damaging mutations. The impact and damaging effect of non-synonymous variants on the functionality of the affected protein can be predicted by computing SIFT ([Kumar et al 2009](http://www.nature.com/nprot/journal/v4/n7/abs/nprot.2009.86.html)) and Polyphen ([Ramentsky et al., 2002](http://nar.oxfordjournals.org/content/30/17/3894.short)) damage scores. This prediction can be extended outside the coding regions using the phastCons ([Siepel et al., 2005](http://genome.cshlp.org/content/15/8/1034.short)) conservation score. By default, variants with a phastCons conservation score higher than 200, a SIFT score lower than 0.05 or a Polyphen score higher than 0.95 are considered as damaging. The threshold value can be changed by the user.
+
+ooo Aqui scores-img.png
+
+## Pathways
+The pathways over which the impact of the mutations found in the VCF uploaded that are deleterious according the thresholds defined above must be selected. Select all and deselect all buttons can help in multiple selections. At least one pathway must be selected.
+
+ooo Aqui pathways-img.png
+
+## Consequence types
+Each mutation found in the uploaded VCF have a predicted effect depending on their relative location inside or outside of transcripts. The set of consequence terms, defined by the [Sequence Ontology](http://www.sequenceontology.org/), that can be currently assigned to each variant or mutation is shown in the ENSEMBL [consequence types table](http://www.ensembl.org/info/genome/variation/predicted_data.html)
+  
 # Results
 
 ![Legend](images/pathivar-legend.png)
