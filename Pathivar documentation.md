@@ -4,9 +4,19 @@ PATHiVAR allows the estimation of the functional impact of mutations over the hu
 Signalling pathways are taken from [KEGG](http://www.genome.jp/kegg/pathway.html). Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively.
 
 # Input Data
-The input data are standard [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) files. 
+The input data are standard [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) files. To select the input VCF file, click on the button **Select VCF file**. It will open the input file window (see below) that displays the **STUDIES **workspace at the server, where different data can be uploaded and results can be stured. 
+
+ooo Aqui VCFfile-img.png
+
+If the VCF file is already in the server it will appear in the **STUDIES ** workspace. If not it must be fistly uploaded from your local desktop(see below). There are two default folders: Data and analysis, but new folders can be created by clicking the **+New Folder** button.
 
 ## Uploading VCF files from your local desktop
+
+If the VCF file is not in the folder yet, it must be uploaded. To do so, click on the button **Upload **and then in the **Choose file** button, that will popu up a file selector window, with which the local desktop can be explored.
+
+ooo Aqui: VCFfileUpload-img.png
+
+Once the file has been selected click on the **Upload** button under the file selected.
 
 ## Selecting sample from a multi-sample VCF
 When the VCF file uploaded contains more than one sample, the sample to be analysed can be selected using this option.
@@ -23,6 +33,11 @@ When both alleles of a gene harbor mutations, but the mutations are different (a
 
 ooo Aqui inheritance-img.png
 
+## Consequence types
+Each mutation found in the uploaded VCF have a predicted effect depending on their relative location inside or outside of transcripts. The set of consequence terms, defined by the [Sequence Ontology](http://www.sequenceontology.org/), that can be currently assigned to each variant or mutation is shown in the ENSEMBL [consequence types table](http://www.ensembl.org/info/genome/variation/predicted_data.html). The consequence types to be taken into account can be selected here. The consequence types with more deleterious potential (splice_acceptor_variant, splice_donor_variant, stop_gained, stop_lost and non_synonymous_codon) are selected by default.
+
+ooo Aqui Consequence-imb.png
+
 ## Prediction of the impact of mutations
 Typically, stop loss, stop gain and splicing disrupting variants are considered damaging mutations. The impact and damaging effect of non-synonymous variants on the functionality of the affected protein can be predicted by computing SIFT ([Kumar et al 2009](http://www.nature.com/nprot/journal/v4/n7/abs/nprot.2009.86.html)) and Polyphen ([Ramentsky et al., 2002](http://nar.oxfordjournals.org/content/30/17/3894.short)) damage scores. This prediction can be extended outside the coding regions using the phastCons ([Siepel et al., 2005](http://genome.cshlp.org/content/15/8/1034.short)) conservation score. By default, variants with a phastCons conservation score higher than 200, a SIFT score lower than 0.05 or a Polyphen score higher than 0.95 are considered as damaging. The threshold value can be changed by the user.
 
@@ -35,11 +50,6 @@ The definitions of signalling pathways used here are taken from [KEGG](http://ww
 
 ooo Aqui pathways-img.png
 
-## Consequence types
-Each mutation found in the uploaded VCF have a predicted effect depending on their relative location inside or outside of transcripts. The set of consequence terms, defined by the [Sequence Ontology](http://www.sequenceontology.org/), that can be currently assigned to each variant or mutation is shown in the ENSEMBL [consequence types table](http://www.ensembl.org/info/genome/variation/predicted_data.html). The consequence types to be taken into account can be selected here. The consequence types with more deleterious potential (splice_acceptor_variant, splice_donor_variant, stop_gained, stop_lost and non_synonymous_codon) are selected by default.
-
-ooo Aqui Consequence-imb.png
-  
 ## Tissue
 Finally, the pattern of gene expression must be taken from the tissue of interest. Deleterious mutations affecting genes that are not expressed in the tissue of interest are irrelevant for signalling in this particular tissue. Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively, and can be selected with the corresponding buttons.
 
@@ -56,4 +66,3 @@ In the example, the upper sub-pathway of the Calcium signalling pathway is activ
 Below is a legend for the default colours for edges, outlines and background.
 
 ![Legend](images/pathivar-legend.png)
-
