@@ -12,6 +12,8 @@ When the VCF file uploaded contains more than one sample, the sample to be analy
 
 ooo SampleName-img.png aqui
 
+Only one sample can be analysed at a time.
+
 # Defining the analysis
 ## Inheritance pattern
 Recessive inheritance means both genes in a pair must be defective to cause the phenotype (typically disease). People with only one defective gene in the pair are considered carriers. Dominant inheritance means that the phenotype arises with only one defective gene. 
