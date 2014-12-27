@@ -3,7 +3,7 @@ PATHiVar allows the estimation of the functional impact of mutations over the hu
 
 # Input Data file
 
-## Uploading VCF file from your local desktop
+## Uploading VCF files from your local desktop
 
 ## Selecting sample from a multi-sample VCF
 
