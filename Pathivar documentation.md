@@ -51,5 +51,9 @@ Once the job has finished, which usually take a few seconds, the results are ava
 
 ooo Aqui results-img.png
 
+In the example, the upper sub-pathway of the Calcium signalling pathway is active (blue background) and transmit the signal (black edges). All the genes are expressed and non mutated. The inhibitor _PRKACA _inhibits _PLN _that, in consequence, does not inhibits _ATP2A1_. Below, several proteins are not expressed (_TRPC1_, _CACNA1C_) and consequently do not transmit the signal (grey edge). Other genes (_CHRNA7_, _BST1_) are active (blue background) and transmit the signal (black edge) but, unfortunately, the receptor protein (_RYR1_) is neither active (grey background) nor functional (red outline), due to deleterious mutations. In other cases, the signal reaches proteins that are expressed (blue background) but non functional (red outline), such as the case of _ITPR1_. Finally, there are cases for which no information on the expression in the selected tissue is available (yellow background), e.g. _PLCZ1_. In some cases switching the source of expression information (Expression Atlas or Human Protein Atlas) can help. 
+
+Below is a legend for the default colours for edges, outlines and background.
 
 ![Legend](images/pathivar-legend.png)
+
