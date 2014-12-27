@@ -8,7 +8,7 @@ The input data are standard [VCF](http://en.wikipedia.org/wiki/Variant_Call_Form
 
 ooo Aqui VCFfile-img.png
 
-If the VCF file is already in the server it will appear in the **STUDIES ** workspace. If not it must be fistly uploaded from your local desktop(see below). There are two default folders: Data and analysis, but new folders can be created by clicking the **+New Folder** button.
+If the VCF file is already in the server it will appear in the **STUDIES** workspace. If not it must be fistly uploaded from your local desktop(see below). There are two default folders: Data and analysis, but new folders can be created by clicking the **+New Folder** button.
 
 ## Uploading VCF files from your local desktop
 
