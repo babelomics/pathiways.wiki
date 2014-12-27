@@ -16,9 +16,9 @@ Only one sample can be analysed at a time.
 
 # Defining the analysis
 ## Inheritance pattern
-Recessive inheritance means both genes in a pair must be defective to cause the phenotype (typically disease). People with only one defective gene in the pair are considered carriers. Dominant inheritance means that the phenotype arises with only one defective gene. 
+**Recessive inheritance** means both genes in a pair must be defective to cause the phenotype (typically disease). Samples with only one defective gene in the pair are considered carriers but do not develop the phenotype. **Dominant inheritance** means that the phenotype arises with only one defective gene. 
 
-When both alleles of a gene harbor mutations, but the mutations are different, these mutations are called compound heterozygous. PATHiVar allows considering this type of effect.
+When both alleles of a gene harbor mutations, but the mutations are different (and deleterious), these mutations cause **compound heterozygous** and the sample will show the fenotype like in the case of an homozygote. PATHiVar allows considering this type of effect.
 
 ooo Aqui inheritance-img.png
 
@@ -40,7 +40,7 @@ Each mutation found in the uploaded VCF have a predicted effect depending on the
 ooo Aqui Consequence-imb.png
   
 ## Tissue
-Finally, the pattern of gene expression must be taken from the tissue of interest. Deleterious mutations affecting genes non expressed in the tissue of interest are irrelevant for signalling in this tissue. Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively, and can be selected with the corresponding buttons.
+Finally, the pattern of gene expression must be taken from the tissue of interest. Deleterious mutations affecting genes that are not expressed in the tissue of interest are irrelevant for signalling in this particular tissue. Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively, and can be selected with the corresponding buttons.
 
 ooo Aqui Tissue-img.png
 
