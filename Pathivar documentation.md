@@ -4,7 +4,7 @@ PATHiVAR allows the estimation of the functional impact of mutations over the hu
 Signalling pathways are taken from [KEGG](http://www.genome.jp/kegg/pathway.html). Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively.
 
 # Input Data
-The input data are standard [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) files. To select the input VCF file, click on the button **Select VCF file**. It will open the input file window (see below) that displays the **STUDIES **workspace at the server, where different data can be uploaded and results can be stured. 
+The input data are standard [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) files. To select the input VCF file, click on the button **Select VCF file**. It will open the input file window (see below) that displays the **STUDIES** workspace at the server, where different data can be uploaded and results can be stored. 
 
 ooo Aqui VCFfile-img.png
 
