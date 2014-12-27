@@ -55,6 +55,10 @@ Finally, the pattern of gene expression must be taken from the tissue of interes
 
 ooo Aqui Tissue-img.png
 
+# Running the study
+
+Once the VCF file has been input, pathways and tissue of interest have been selected and the conditions under which a variant is deleterious have been defined, the analysis can be carried out. To do so, you can give a name to the job and click on the **Launch Job** button on the bottom of the page. 
+
 # Results
 
 Once the job has finished, which usually take a few seconds, the results are available for their visualization. Clicking over the job brings the results screen, where the pathways selected are represented (one pathway per tab) as shown below:
@@ -66,3 +70,10 @@ In the example, the upper sub-pathway of the Calcium signalling pathway is activ
 Below is a legend for the default colours for edges, outlines and background.
 
 ![Legend](images/pathivar-legend.png)
+
+
+***
+
+## Anonymous session
+
+By default 
