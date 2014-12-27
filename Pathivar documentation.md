@@ -57,7 +57,21 @@ ooo Aqui Tissue-img.png
 
 # Running the study
 
-Once the VCF file has been input, pathways and tissue of interest have been selected and the conditions under which a variant is deleterious have been defined, the analysis can be carried out. To do so, you can give a name to the job and click on the **Launch Job** button in the bottom of the page. 
+Once the VCF file has been input, pathways and tissue of interest have been selected and the conditions under which a variant is deleterious have been defined, the analysis can be carried out. To do so, you can give a name to the job and click on the **Launch Job** button in the bottom of the page. Once the job is launched, the jobs windows is open on the right side of the program.
+
+ooo Aqui Jobs1-img.png
+
+In it, the job appears initially in running state. When the job is finished and the results are available, the job appears in the finished status with a check symbol (see below)
+
+ooo Aqui Jobs2-img.png
+
+Then, the results can be displayed by clicking on the job.
+
+## The menu options
+
+ooo Aqui Menu-img.png
+
+From the menu, using the option **Jobs**, the Jobs window can be acceded any time. The option **Studies** allows accessing the **STUDIES** workspace. The **Profile** option allows changing user's parameters (not useful in anonymous mode). Finally, the option **Logout** ends the session. If the session was in anonymous mode, all the data uploaded and the results obtained are lost. 
 
 # Results
 
