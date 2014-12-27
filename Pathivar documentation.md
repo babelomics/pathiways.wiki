@@ -2,11 +2,13 @@
 PATHiVar allows the estimation of the functional impact of mutations over the human signalling network. It directly analyses VCF files, extract the damaging mutations, locate them over the signalling pathways in the selected tissue (with the appropriate expression pattern) and provides a comprehensive, graphic and interactive view of the predicted changes in the signal transduction probabilities across the different signalling pathways. PATHiVar uses a probabilistic model ([Sebastian-Leon et al, 2013](http://nar.oxfordjournals.org/content/early/2013/06/08/nar.gkt451.short); [2014](http://www.biomedcentral.com/1752-0509/8/121)) that estimates the probabilities of signal transduction across signalling pathways from the corresponding values of gene expression. 
 Signalling pathways are taken from [KEGG](http://www.genome.jp/kegg/pathway.html). Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively.
 
-# Input Data file
+# Input Data
 
 ## Uploading VCF files from your local desktop
 
 ## Selecting sample from a multi-sample VCF
+When the VCF file uploaded contains more than one sample, the sample to be analysed can be selected using this option.
+>>> SampleName-img.png aqui
 
 ## Inheritance pattern
 Recessive inheritance means both genes in a pair must be defective to cause the phenotype (typically disease). People with only one defective gene in the pair are considered carriers. Dominant inheritance means that the phenotype arises with only one defective gene. 
