@@ -31,7 +31,9 @@ The pathways over which the impact of the mutations found in the VCF uploaded th
 ooo Aqui pathways-img.png
 
 ## Consequence types
-Each mutation found in the uploaded VCF have a predicted effect depending on their relative location inside or outside of transcripts. The set of consequence terms, defined by the [Sequence Ontology](http://www.sequenceontology.org/), that can be currently assigned to each variant or mutation is shown in the ENSEMBL [consequence types table](http://www.ensembl.org/info/genome/variation/predicted_data.html)
+Each mutation found in the uploaded VCF have a predicted effect depending on their relative location inside or outside of transcripts. The set of consequence terms, defined by the [Sequence Ontology](http://www.sequenceontology.org/), that can be currently assigned to each variant or mutation is shown in the ENSEMBL [consequence types table](http://www.ensembl.org/info/genome/variation/predicted_data.html). The consequence types to be taken into account can be selected here. The consequence types with more deleterious potential (splice_acceptor_variant, splice_donor_variant, stop_gained, stop_lost and non_synonymous_codon) are selected by default.
+
+ooo Aqui Consequence-imb.png
   
 # Results
 
