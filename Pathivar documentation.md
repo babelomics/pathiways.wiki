@@ -1,9 +1,10 @@
 # Background
-PATHiVar allows the estimation of the functional impact of mutations over the human signalling network. It directly analyses VCF files, extract the damaging mutations, locate them over the signalling pathways in the selected tissue (with the appropriate expression pattern) and provides a comprehensive, graphic and interactive view of the predicted changes in the signal transduction probabilities across the different signalling pathways. PATHiVar uses a probabilistic model ([Sebastian-Leon et al, 2013](http://nar.oxfordjournals.org/content/early/2013/06/08/nar.gkt451.short); [2014](http://www.biomedcentral.com/1752-0509/8/121)) that estimates the probabilities of signal transduction across signalling pathways from the corresponding values of gene expression. 
+PATHiVar allows the estimation of the functional impact of mutations over the human signalling network. It directly analyses **VCF** files, extract the damaging mutations, locate them over the **signalling pathways** in the selected **tissue** (with the appropriate expression pattern) and provides a comprehensive, graphic and interactive view of the predicted changes in the **signal transduction probabilities** across the different signalling pathways. PATHiVar uses a probabilistic model ([Sebastian-Leon et al, 2013](http://nar.oxfordjournals.org/content/early/2013/06/08/nar.gkt451.short); [2014](http://www.biomedcentral.com/1752-0509/8/121)) that estimates the probabilities of signal transduction across signalling pathways from the corresponding values of gene expression. 
 
 Signalling pathways are taken from [KEGG](http://www.genome.jp/kegg/pathway.html). Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively.
 
 # Input Data
+The input data are standard [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) files. 
 
 ## Uploading VCF files from your local desktop
 
@@ -45,5 +46,10 @@ Finally, the pattern of gene expression must be taken from the tissue of interes
 ooo Aqui Tissue-img.png
 
 # Results
+
+Once the job has finished, which usually take a few seconds, the results are available for their visualization. Clicking over the job brings the results screen, where the pathways selected are represented (one pathway per tab) as shown below:
+
+ooo Aqui results-img.png
+
 
 ![Legend](images/pathivar-legend.png)
