@@ -88,6 +88,14 @@ Below is a legend for the default colours for edges, outlines and background.
 
 ***
 
+## Session types
+
 ## Anonymous session
 
-By default 
+By default sessions are started in **anonymous** mode. This means that once the session is finished, either because you log out or after 24 hours of inactivity, all the data uploaded and all the results obtained are lost.
+
+## Registered user session
+
+Additionally, users can create an user account (through the **sign up** option in the initial menu) and login (through the **Login** option) with an user name and a password. In this case, the data and the results are maintained in the account created.
+
+
