@@ -36,7 +36,7 @@ When both alleles of a gene harbor mutations, but the mutations are different (a
 ## Consequence types
 Each mutation found in the uploaded VCF have a predicted effect depending on their relative location inside or outside of transcripts. The set of consequence terms, defined by the [Sequence Ontology](http://www.sequenceontology.org/), that can be currently assigned to each variant or mutation is shown in the ENSEMBL [consequence types table](http://www.ensembl.org/info/genome/variation/predicted_data.html). The consequence types to be taken into account can be selected here. The consequence types with more deleterious potential (splice_acceptor_variant, splice_donor_variant, stop_gained, stop_lost and non_synonymous_codon) are selected by default.
 
-![](images/Consequence-img.png)
+![image](images/Consequence-img.png)
 
 ## Prediction of the impact of mutations
 Typically, stop loss, stop gain and splicing disrupting variants are considered damaging mutations. The impact and damaging effect of non-synonymous variants on the functionality of the affected protein can be predicted by computing SIFT ([Kumar et al 2009](http://www.nature.com/nprot/journal/v4/n7/abs/nprot.2009.86.html)) and Polyphen ([Ramentsky et al., 2002](http://nar.oxfordjournals.org/content/30/17/3894.short)) damage scores. This prediction can be extended outside the coding regions using the phastCons ([Siepel et al., 2005](http://genome.cshlp.org/content/15/8/1034.short)) conservation score. By default, variants with a phastCons conservation score higher than 200, a SIFT score lower than 0.05 or a Polyphen score higher than 0.95 are considered as damaging. The threshold value can be changed by the user.
@@ -97,5 +97,4 @@ By default sessions are started in **anonymous** mode. This means that once the 
 ## Registered user session
 
 Additionally, users can create an user account (through the **sign up** option in the initial menu) and login (through the **Login** option) with an user name and a password. In this case, the data and the results are maintained in the account created.
-
 
