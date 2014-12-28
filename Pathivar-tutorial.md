@@ -16,6 +16,10 @@ In the right part of the screen, once the job is launched, a list with the launc
 
 ![image](images/pathivartut_launchexample.png)
 
-There are four stages for a job: I)Prepared, II)Queued, III)Running and IV)Ready. Once the job has finished, the state "Ready" apears. By clicking there, the results
+There are four stages for a job: I)Prepared, II)Queued, III)Running and IV)Ready. Once the job has finished, the state "Ready" appears.
 
 ![image](images/pathivartut_jobstates.png)
+
+By clicking there, the results page will be loaded. Tissue and conditions selected are shown above the graphic representation. Below the analysis information, the names of the pathways are clickable to represent the results.
+
+![image](images/pathivartut_results.png)
