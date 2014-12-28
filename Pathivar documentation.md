@@ -48,12 +48,12 @@ The pathways over which the impact of the mutations found in the VCF uploaded th
 
 The definitions of signalling pathways used here are taken from [KEGG](http://www.genome.jp/kegg/pathway.html). 
 
-![image](images/pathways-img.png)
+![image](images/pathway-img.png)
 
 ## Tissue
 Finally, the pattern of gene expression must be taken from the tissue of interest. Deleterious mutations affecting genes that are not expressed in the tissue of interest are irrelevant for signalling in this particular tissue. Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively, and can be selected with the corresponding buttons.
 
-![image](images/Tissue-img.png)
+![image](images/Tissues-img.png)
 
 # Running the study
 
@@ -77,7 +77,7 @@ From the menu, using the option **Jobs**, the Jobs window can be acceded any tim
 
 Once the job has finished, which usually take a few seconds, the results are available for their visualization. Clicking over the job brings the results screen, where the pathways selected are represented (one pathway per tab) as shown below:
 
-![image](images/results-img.png)
+![image](images/results-img1.png)
 
 In the example, the upper sub-pathway of the Calcium signalling pathway is active (blue background) and transmit the signal (black edges). All the genes are expressed and non mutated. The inhibitor _PRKACA _inhibits _PLN _that, in consequence, does not inhibits _ATP2A1_. Below, several proteins are not expressed (_TRPC1_, _CACNA1C_) and consequently do not transmit the signal (grey edge). Other genes (_CHRNA7_, _BST1_) are active (blue background) and transmit the signal (black edge) but, unfortunately, the receptor protein (_RYR1_) is neither active (grey background) nor functional (red outline), due to deleterious mutations. In other cases, the signal reaches proteins that are expressed (blue background) but non functional (red outline), such as the case of _ITPR1_. Finally, there are cases for which no information on the expression in the selected tissue is available (yellow background), e.g. _PLCZ1_. In some cases switching the source of expression information (Expression Atlas or Human Protein Atlas) can help. 
 
