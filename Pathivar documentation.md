@@ -48,7 +48,7 @@ The pathways over which the impact of the mutations found in the VCF uploaded th
 
 The definitions of signalling pathways used here are taken from [KEGG](http://www.genome.jp/kegg/pathway.html). 
 
-![image](images/pathway-img.png)
+![image](images/Pathway-img.png)
 
 ## Tissue
 Finally, the pattern of gene expression must be taken from the tissue of interest. Deleterious mutations affecting genes that are not expressed in the tissue of interest are irrelevant for signalling in this particular tissue. Gene or protein expression values in different tissues are taken from the [Expression atlas](http://www.ebi.ac.uk/gxa/home) and the [Human Protein Atlas](http://www.proteinatlas.org/), respectively, and can be selected with the corresponding buttons.
