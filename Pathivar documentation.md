@@ -75,7 +75,7 @@ From the menu, using the option **Jobs**, the Jobs window can be acceded any tim
 
 # Results
 
-Once the job has finished, which usually take a few seconds, the results are available for their visualization. Clicking over the job brings the results screen, where the pathways selected are represented (one pathway per tab) as shown below:
+Once the job has finished, which usually take several minutes, the results are available for their visualization. Clicking over the job brings the results screen, where the pathways selected are represented (one pathway per tab) as shown below:
 
 ![image](images/results-img1.png)
 
