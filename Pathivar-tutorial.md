@@ -4,7 +4,7 @@ To start using [PATHiVAR](http://pathivar.babelomics.org/) click on the **Run** 
 
 ![image](images/pathivartut_run.png)
 
-You will be redirected to the form page. In the up-right corner, click on the Run example button to launch the example.
+You will be redirected to the form page. In the up-right corner, click on the **Run example** button to launch the example.
 
 ![image](images/pathivartut_inputparameters.png)
 
@@ -16,7 +16,7 @@ There are four stages for a job: I)Prepared, II)Queued, III)Running and IV)Ready
 
 ![image](images/pathivartut_jobstates.png)
 
-By clicking there, the results page will be loaded. Tissue and conditions selected are shown above the graphic representation. Below the analysis information, the names of the pathways are clickable to represent the results.
+By clicking there, the results page will be loaded. Tissue and conditions selected are shown above the graphic representation. Below the analysis information, the name of the pathways are clickable to represent the results.
 
 ![image](images/pathivartut_results.png)
 
