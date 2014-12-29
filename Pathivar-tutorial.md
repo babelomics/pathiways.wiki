@@ -1,7 +1,3 @@
-#Overview
-
-Si, y luego explicas como ver el job y comentas algo sobre los resultados. Puedes utilizar lo que he puesto en la documentación.
-
 #Getting started PATHiVAR
 
 To start using [PATHiVAR](http://pathivar.babelomics.org/) click on the **Run** button.
@@ -23,3 +19,10 @@ There are four stages for a job: I)Prepared, II)Queued, III)Running and IV)Ready
 By clicking there, the results page will be loaded. Tissue and conditions selected are shown above the graphic representation. Below the analysis information, the names of the pathways are clickable to represent the results.
 
 ![image](images/pathivartut_results.png)
+
+Each clickable pathways will show the modeled pathways extracted from KEGG, in which all the information from the analysis is shown. See the [documentation section](https://github.com/babelomics/pathiways/wiki/Pathivar-documentation) to find more details on how to interpret the results.
+
+#Parameters in the PATHiVAR example
+
+For the example in the PATHiVAR tool, an individual from the [1000 Genome Project](www.1000genomes.org/) (**NA19600**) is selected. The inheritance pattern is **recessive**, which take into account **compound heterozygotes**. Besides, the consequence types included are **splice acceptor variant, splice donor variant, stop gained, stop lost, non synonymous codon and exon variant**. **SIFT and PolyPhen** deleteriousness indexes are included with the defoult values (0.05 and 0.95 respectively). The selected pathways are ERBB SIGNALING PATHWAY,
+CALCIUM SIGNALING PATHWAY, NEUROACTIVE LIGAND-RECEPTOR INTERACTION, APOPTOSIS. Finaly, **lung** tissue is selected from the Expression Atlas. 
