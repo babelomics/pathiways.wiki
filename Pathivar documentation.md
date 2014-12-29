@@ -12,7 +12,7 @@ If the VCF file is already in the server it will appear in the **STUDIES** works
 
 ## Uploading VCF files from your local desktop
 
-If the VCF file is not in the folder yet, it must be uploaded. To do so, click on the button **Upload **and then in the **Choose file** button, that will popu up a file selector window, with which the local desktop can be explored.
+If the VCF file is not in the folder yet, it must be uploaded. To do so, click on the button **Upload** and then in the **Choose file** button, that will popu up a file selector window, with which the local desktop can be explored.
 
 ![image](images/VCFfileUpload-img.png)
 
