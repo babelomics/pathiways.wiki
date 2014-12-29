@@ -97,4 +97,3 @@ By default sessions are started in **anonymous** mode. This means that once the 
 ## Registered user session
 
 Additionally, users can create an user account (through the **sign up** option in the initial menu) and login (through the **Login** option) with an user name and a password. In this case, the data and the results are maintained in the account created.
-
