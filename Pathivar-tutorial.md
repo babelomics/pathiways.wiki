@@ -20,7 +20,7 @@ By clicking there, the results page will be loaded. Tissue and conditions select
 
 ![image](images/pathivartut_results.png)
 
-Each clickable pathways will show the modeled pathways extracted from KEGG, in which all the information from the analysis is shown. See the [documentation section](https://github.com/babelomics/pathiways/wiki/Pathivar-documentation) to find more details on how to interpret the results.
+Each clickable pathway will show the modeled pathway extracted from KEGG, in which all the information from the analysis is shown. See the [documentation section](https://github.com/babelomics/pathiways/wiki/Pathivar-documentation) to find more details on how to interpret the results.
 
 #Parameters in the PATHiVAR example
 
