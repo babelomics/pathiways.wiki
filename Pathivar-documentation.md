@@ -43,6 +43,8 @@ Typically, stop loss, stop gain and splicing disrupting variants are considered 
 
 ![image](images/scores-img.png)
 
+The pathogenicity indexes are taken from [CellBase](http://nar.oxfordjournals.org/content/40/W1/W609.short). The current versions of the databases used for the annotation can be consulted [here](https://github.com/opencb/cellbase/wiki/Data-Sources-and-Species). 
+
 ## Pathways
 The pathways over which the impact of the mutations found in the VCF uploaded that are deleterious according the thresholds defined above must be selected here. **Select all** and **deselect all** buttons can help in multiple selections. At least one pathway must be selected.
 
