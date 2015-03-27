@@ -57,6 +57,12 @@ Finally, the pattern of gene expression must be taken from the tissue of interes
 
 ![image](images/Tissues-img.png)
 
+![image](images/Tissues-custom-img.png)
+
+![image](images/Tissues-aditional-img.png)
+
+
+
 # Running the study
 
 Once the VCF file has been input, pathways and tissue of interest have been selected and the conditions under which a variant is deleterious have been defined, the analysis can be carried out. To do so, you can give a name to the job and click on the **Launch Job** button in the bottom of the page. Once the job is launched, the jobs windows is open on the right side of the program.
@@ -87,6 +93,8 @@ Below is a legend for the default colours for edges, outlines and background.
 
 ![Legend](images/pathivar-legend.png)
 
+
+![image](images/result-table-img.png)
 
 ***
 
