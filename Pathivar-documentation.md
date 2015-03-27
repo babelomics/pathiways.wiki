@@ -57,9 +57,9 @@ Finally, the pattern of gene expression must be taken from the tissue of interes
 
 ![image](images/Tissues-img.png)
 
-![image](images/Tissues-custom-img.png)
-
 ![image](images/Tissues-aditional-img.png)
+
+![image](images/Tissues-custom-img.png)
 
 
 
