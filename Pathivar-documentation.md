@@ -57,12 +57,13 @@ Finally, the pattern of gene expression must be taken from the tissue of interes
 
 ![image](images/Tissues-img.png)
 
-The **Custom** button opens a box that allows introducing a list of genes with the corresponding gene expression values, that will overwrite the values reported for the selected database in the selected tissue. 
-
-![image](images/Tissues-custom-img.png)
+The **Additional gene list** allows including in the model genes not present in the tissue. Here a list of gene identifiers can be provided.
 
 ![image](images/Tissues-aditional-img.png)
 
+Modeling other tissues or different conditions not represented in the two tissie gene expression databases is also possible. The **Custom** button opens a box that allows introducing a list of genes expressed in the user-defined condition. 
+
+![image](images/Tissues-custom-img.png)
 
 # Running the study
 
