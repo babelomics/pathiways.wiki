@@ -57,11 +57,11 @@ Finally, the pattern of gene expression must be taken from the tissue of interes
 
 ![image](images/Tissues-img.png)
 
-The **Additional gene list** allows including in the model genes not present in the tissue. Here a list of gene identifiers can be provided.
+The **Additional gene list** allows including in the model genes not present in the tissue. In this box a list of gene identifiers can be provided.
 
 ![image](images/Tissues-aditional-img.png)
 
-Modeling other tissues or different conditions not represented in the two tissie gene expression databases is also possible. The **Custom** button opens a box that allows introducing a list of genes expressed in the user-defined condition. 
+Modeling other tissues or different conditions not represented in the two databases of tissue gene expression ([Expression atlas](http://www.ebi.ac.uk/gxa/home) and [Human Protein Atlas](http://www.proteinatlas.org/)) is also possible. The **Custom** button opens a box that allows introducing a list of genes expressed in the user-defined condition. 
 
 ![image](images/Tissues-custom-img.png)
 
