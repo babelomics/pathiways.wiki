@@ -57,6 +57,8 @@ Finally, the pattern of gene expression must be taken from the tissue of interes
 
 ![image](images/Tissues-img.png)
 
+The **Custom** button opens a box that allows introducing a list of genes with the corresponding gene expression values, that will overwrite the values reported for the selected database in the selected tissue. 
+
 ![image](images/Tissues-custom-img.png)
 
 ![image](images/Tissues-aditional-img.png)
