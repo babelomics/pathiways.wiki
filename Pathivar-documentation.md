@@ -95,6 +95,7 @@ Below is a legend for the default colours for edges, outlines and background.
 
 ![Legend](images/pathivar-legend.png)
 
+Also, for each pathway a list of the sub-pathways which have changed, with information on the receptor and effector protein, the status and the functionality affected, is reported. This list can be downloaded.
 
 ![image](images/result-table-img.png)
 
